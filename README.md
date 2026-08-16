@@ -8,6 +8,8 @@
 
 add all your github stars, autoupdating, [in one click](https://starsum.jia.build) [(repo)](https://github.com/jia-seed/starsum)
 
+i was a computer engineering student with an econ minor
+
 co-founder @ **[jam](https://www.spreadjam.com/)** (backed by co-founders of lovable, hugging face)
 
 [![GitHub stars](https://img.shields.io/github/stars/wespreadjam/jam-nodes?style=for-the-badge)](https://github.com/wespreadjam/jam-nodes) 
