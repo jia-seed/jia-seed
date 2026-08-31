@@ -1,4 +1,4 @@
-# hey, i'm jia!
+# hey, i'm jia! i'm 22 and i'm on leave from college to build a startup xD 
 
 [![Website](https://img.shields.io/badge/jia.build-portfolio-black?style=for-the-badge)](https://www.jia.sc)
 
