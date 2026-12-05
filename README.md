@@ -3,7 +3,7 @@
 [![Website](https://img.shields.io/badge/jia.build-portfolio-black?style=for-the-badge)](https://www.jia.sc)
 
 <!--STARS_START-->
-![Total Stars](https://img.shields.io/badge/total__stars-310-8B5CF6?style=for-the-badge&logo=github)
+![Total Stars](https://img.shields.io/badge/total_stars-1,502-8B5CF6?style=for-the-badge&logo=github)
 <!--STARS_END-->
 
 add all your github stars, autoupdating, [in one click](https://starsum.jia.build) [(repo)](https://github.com/jia-seed/starsum)
@@ -11,8 +11,6 @@ add all your github stars, autoupdating, [in one click](https://starsum.jia.buil
 i was a computer engineering student with an econ minor
 
 co-founder @ **[jam](https://www.spreadjam.com/)** (backed by co-founders of lovable, hugging face)
-
-[![GitHub stars](https://img.shields.io/github/stars/wespreadjam/jam-nodes?style=for-the-badge)](https://github.com/wespreadjam/jam-nodes) 
 
 my personal site: [stalkmefor.free](http://stalkmefor.free/
 )
