@@ -10,7 +10,7 @@ add all your github stars, autoupdating, [in one click](https://starsum.jia.buil
 
 i was a computer engineering student with an econ minor
 
-co-founder @ **[jam](https://www.spreadjam.com/)** (backed by co-founders of lovable, hugging face)
+co-founder @ **[jam](https://www.spreadjam.com/)** (backed by co-founders of lovable, hugging face, docker)
 
 my personal site: [stalkmefor.free](http://stalkmefor.free/
 )
