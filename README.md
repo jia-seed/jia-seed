@@ -27,7 +27,7 @@ prev sprint.dev (20k users in 5 months, $48k profit)
   <img width="112" height="71" alt="intuit" src="https://github.com/user-attachments/assets/adca7b78-62f6-4609-bbab-752f0f88fcdf" />
 </p>
     
-<p align="center"><em>turned down SWE offers from both to go full-time on own products</em></p>
+<p align="center"><em>turned down software engineering offers from both to go full-time on own products</em></p>
 
 ---
 
