@@ -2,7 +2,7 @@
 
 [![Website](https://img.shields.io/badge/jia.build-portfolio-black?style=for-the-badge)](https://www.jia.sc)
 
-![Total Stars](https://img.shields.io/badge/total_stars-2,105-8B5CF6?style=for-the-badge&logo=github)
+![Total Stars](https://img.shields.io/badge/total_stars-2,506-8B5CF6?style=for-the-badge&logo=github)
 
 add all your github stars, autoupdating, [in one click](https://starsum.jia.build) [(repo)](https://github.com/jia-seed/starsum)
 
